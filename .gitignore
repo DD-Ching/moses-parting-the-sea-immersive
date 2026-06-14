@@ -1,6 +1,7 @@
 node_modules/
+dist/
+.vite/
 .DS_Store
-Thumbs.db
 *.log
-server.js
-.playwright-mcp/
+*-check.jpg
+vite-dev*.log
